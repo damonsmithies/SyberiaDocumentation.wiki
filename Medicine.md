@@ -13,7 +13,7 @@ Injectors are analogous to ampoules, but there is no need to use syringes. All i
 <h1>Unknown / TBC</h1>
 <p>Some have not been identified, they often have names similar to the real thing but take these with a pinch of salt!</p>
 
-Substance | Heal Time (s) | Overdose Increment | Possible use / Real life use
+Substance | Heal Time (s) | Overdose Increment | Possible / Real life use
 -- | -- | -- | --
 Dicinon | ? | ? | Anti hemorrhagic for capillary bleeding.
 Citramon | ? | ? | Alleviate pain, reduce fever, and provide relief from headaches and migraines.
