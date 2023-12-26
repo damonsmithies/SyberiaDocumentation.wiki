@@ -1,5 +1,8 @@
-<html><body>
-<!--StartFragment--><h1><a id="user-content-medicine" class="anchor" aria-hidden="true" tabindex="-1" href="https://github.com/ivanilsonjunior/SyberiaScripts/wiki/Medicine-Page#medicine"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a>Medicine</h1>
+<html>
+<body>
+<!--StartFragment-->
+<h1><a id="user-content-medicine" class="anchor" aria-hidden="true" tabindex="-1" href="https://github.com/ivanilsonjunior/SyberiaScripts/wiki/Medicine-Page#medicine">
+<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a>Medicine</h1>
 <p>More than ten new diseases and injuries.
 More than 100 genuine medicines and drugs.
 Advanced system of injuries and operations.</p>
