@@ -10,6 +10,12 @@ Injectors are analogous to ampoules, but there is no need to use syringes. All i
 
 ![](https://user-images.githubusercontent.com/7808279/172045453-843f2e5a-6413-46f9-af82-4c2e8bc7d817.png)
 
+<h1>Unknown / TBC</h1>
+<p>Some have not been identified, they often have names similar to the real thing but take these with a pinch of salt!</p>
+Substance | Heal Time (s) | Overdose Increment | Possible use
+-- | -- | --
+Dicinon | ? | ? | Anti hemorrhagic for capillary bleeding.
+
 <h1>Diseases</h1>
 <h2>HEMATOMA / BRUISE</h2>
 <p>Hematomas can be obtained when injured by a zombie or hit with a blunt weapon.
